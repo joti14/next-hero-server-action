@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "title": "Buy groceries",
+    "description": "Milk, eggs, bread, and fruits",
+    "completed": false,
+    "status": "pending",
+    "assignedTo": "Joti",
+    "dueDate": "2026-04-24",
+    "priority": "medium"
+  },
+  {
+    "id": 2,
+    "title": "Finish project report",
+    "description": "Complete the final draft and send to manager",
+    "completed": false,
+    "status": "in-progress",
+    "assignedTo": "Rahim",
+    "dueDate": "2026-04-25",
+    "priority": "high"
+  },
+  {
+    "id": 3,
+    "title": "Workout",
+    "description": "30 minutes of cardio and stretching",
+    "completed": true,
+    "status": "completed",
+    "assignedTo": "Joti",
+    "dueDate": "2026-04-22",
+    "priority": "low"
+  },
+  {
+    "id": 4,
+    "title": "Read a book",
+    "description": "Read 20 pages of a self-development book",
+    "completed": false,
+    "status": "pending",
+    "assignedTo": "Karim",
+    "dueDate": "2026-04-26",
+    "priority": "low"
+  },
+  {
+    "id": 5,
+    "title": "Team meeting",
+    "description": "Weekly sync-up with the development team",
+    "completed": false,
+    "status": "in-progress",
+    "assignedTo": "Ayesha",
+    "dueDate": "2026-04-23",
+    "priority": "high"
+  }
+]
